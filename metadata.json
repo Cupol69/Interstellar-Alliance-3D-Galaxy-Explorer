@@ -1,0 +1,6 @@
+{
+  "name": "Interstellar Alliance 3D Galaxy Explorer",
+  "description": "3D интерактивная карта Межзвездного Союза на Three.js в стиле Cyberpunk с планетами Эслер, Диснит, Тумесоут, Бурхад и Базой №18 (Луна), неоновым HUD-интерфейсом и полноэкранным режимом.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
